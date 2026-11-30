@@ -22,6 +22,8 @@ More on [www.vanillabp.io](https://www.vanillabp.io).
    which runs right away.
 1. Working with a coding agent? Install the [VanillaBP skills](https://github.com/vanillabp/skills).
    They let the agent pick and combine the blueprints your BPMN model needs.
+1. Prefer to watch first? The [VanillaBP channel on YouTube](https://www.youtube.com/@VanillaBP)
+   explains VanillaBP step by step. Each episode links to the next one.
 
 Coming from VanillaBP 1? The wiki has a
 [section for you](https://github.com/vanillabp/adapter-platform-integration/wiki#coming-from-vanillabp-1).
@@ -46,6 +48,13 @@ one, and running workflows finish on the old one.
       for the embedded engine ([about Camunda 7](https://docs.camunda.org))
     * [Camunda 8 adapter](https://github.com/vanillabp/camunda8-adapter),
       for a Camunda 8 cluster ([about Camunda 8](https://docs.camunda.io))
+* Successors of Camunda 7. Both run embedded in the application, like Camunda 7, and kept its
+  database schema and its API. Camunda 7 Community Edition ended with 7.24, so an application which
+  wants to stay on an embedded engine of this kind moves to one of them:
+    * [CIB seven adapter](https://github.com/vanillabp/cibseven-adapter),
+      for CIB seven, the fork of CIB software ([about CIB seven](https://cibseven.org))
+    * [Operaton adapter](https://github.com/vanillabp/operaton-adapter),
+      for Operaton, the open source successor of Camunda 7 ([about Operaton](https://operaton.org))
 * [Process Engine API](https://github.com/bpm-crafters/process-engine-api) of bpm-crafters:
     * [Process Engine API adapter](https://github.com/vanillabp/process-engine-api-adapter),
       for every engine the Process Engine API supports. This adapter is experimental. Its
@@ -78,6 +87,8 @@ one when your application needs what it does.
   workflow module. The part which runs in your application is one adapter per engine:
     * [Business Cockpit adapter for Camunda 7](https://github.com/vanillabp/business-cockpit-camunda7-adapter)
     * [Business Cockpit adapter for Camunda 8](https://github.com/vanillabp/business-cockpit-camunda8-adapter)
+    * [Business Cockpit adapter for CIB seven](https://github.com/vanillabp/business-cockpit-cibseven-adapter)
+    * [Business Cockpit adapter for Operaton](https://github.com/vanillabp/business-cockpit-operaton-adapter)
     * [Business Cockpit adapter for the Process Engine API](https://github.com/vanillabp/business-cockpit-process-engine-api-adapter),
       experimental like the Process Engine API adapter
 
